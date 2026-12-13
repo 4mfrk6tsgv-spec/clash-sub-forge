@@ -1,0 +1,21 @@
+# Copy to sources.yaml and list the subscription sources you operate.
+# Only aggregate sources you have the right to use.
+#
+# format: yaml    -> Clash YAML document with a proxies list
+#         b64list -> base64-encoded URI list (classic v2ray subscription)
+#         lines   -> plain URI lines (ss://, vmess://, vless://, ...)
+# url may contain {date} (YYYY-MM-DD) and {date_compact} (YYYYMMDD)
+# for sources that publish one file per day.
+sources:
+  - name: my-provider-a
+    format: yaml
+    url: https://example.com/subscription-a.yaml
+  - name: my-provider-b
+    format: b64list
+    url: https://example.com/subscription-b.txt
+  - name: daily-source
+    format: b64list
+    url: https://example.com/nodes/{date_compact}.txt
+  - name: local-file
+    format: lines
+    path: ./my-nodes.txt
