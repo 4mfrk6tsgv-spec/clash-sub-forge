@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a problem (synthetic examples only, no real credentials)
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: command
+    attributes:
+      label: Command you ran
+      placeholder: clash-sub-forge parse --config sources.yaml
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Do not paste real node credentials or subscription tokens.
+    validations:
+      required: true
