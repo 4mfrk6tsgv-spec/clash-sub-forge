@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/
+sources.yaml
+clash.yaml
+*.raw
+candidates.json
+picked.json
+results*.jsonl
+status*.jsonl
